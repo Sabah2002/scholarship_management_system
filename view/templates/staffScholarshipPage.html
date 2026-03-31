@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scholarships</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/staffScholarship.css') }}">
+</head>
+<body>
+    <header class="topheader">
+        <h1>Scholarships</h1>
+    </header>
+
+    <section class="scholarship-cards">
+        {% if scholarships %}
+            {% for s in scholarships %}
+            <div class="card scholarship-card">
+                <h3>{{ s[1] }}</h3> 
+                <p>{{ s[2] }}</p>
+                <p><strong>Amount:</strong> ₹{{ s[3] }}</p>
+                <p><strong>Deadline:</strong> {{ s[4] }}</p>
+            </div>
+            
+            {% endfor %}
+        {% else %}
+            <p>No scholarships available.</p>
+        {% endif %}
+    </section>
+</body>
+</html>

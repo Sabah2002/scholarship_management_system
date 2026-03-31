@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Applications</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/adminAppli.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Student Scholarship Applications</h2>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Scholarship</th>
+<th>Name</th>
+<th>Amount</th>
+<th>Date</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+{% for app in application %}
+
+<tr>
+<td>{{ app[0] }}</td>
+<td>{{ app[3] }}</td>
+<td>{{ app[1] }}</td>
+<td>₹{{ app[4] }}</td>
+<td>{{ app[4] }}</td>
+<td>{{ app[5] }}</td>
+
+<td>
+    <a href="{{ url_for('process_students', id=app[0]) }}">
+        Process & Approve
+    </a>
+</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</div>
+
+</body>
+</html>

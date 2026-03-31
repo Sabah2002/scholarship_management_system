@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Staff Dashboard</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/student.css') }}">
+</head>
+        <body>
+            <header class="topheader">
+
+                <h1>Staff</h1>
+            </header>
+    <section class="dashboard">
+
+    <div class="card announcement">
+<img src="{{ url_for('static', filename='assets/staffanoun.svg') }}">
+    <h3><a href="announcement_staff">Announcements</a></h3>
+
+</div>
+
+    <div class="card highlight">
+<img src="{{ url_for('static', filename='assets/cap_purple.png')}}"class="hat-img">
+<h3> <a href="/staff_scholarships">View Scholarships</a></h3>
+
+    </div>
+
+        <div  class="card highlight login">
+<img src="{{ url_for('static', filename='assets/staffLogout.svg') }}">
+<h3> <a href="staff_login">Logout</a></h3>
+
+    </div> 
+    <div class="card applistatus">
+<h3> Application Status</h3>
+
+    </div>
+    <div  class="card Profile">
+<h3> My Profile</h3>
+    </div>
+
+     <div  class="card highlight Registration">
+<img src="{{ url_for('static', filename='assets/staffanoun.svg') }}">
+<h3> How To Fill Registration Form
+</h3>
+
+    </div>
+    </section>
+    
+        
+    </body>
+</html>

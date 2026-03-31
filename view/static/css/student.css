@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f7f7f7;
+}
+
+.topheader {
+    background-color: #ffffff;
+    padding: 20px 40px;
+    border-bottom: 4px solid #2b0ae9;
+    position: relative;
+}
+
+.topheader h1 {
+    color: #000;
+    margin: 0;
+}
+
+.back-btn {
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 20%;
+    color: black;
+}
+
+.back-btn:hover {
+    background-color: rgba(210, 11, 11, 0.2);
+}
+
+
+.dashboard {
+  display: grid;
+  grid-template-columns:repeat(3,1fr);
+  gap: 25px;
+  padding: 30px;
+}
+
+.card {
+  background: #fff;
+  border: 2px solid black;
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.rightpanel {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.card h3 {
+    color: #140208;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #140404;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #000;
+}
+
+.highlight {
+    border: 2px solid #0b0205;
+}
+.announcement {
+    display: flex;
+    align-items: center;
+    gap: 15px;       
+}
+
+.announce-img {
+    width: 45px;
+    height: 45px;
+}
+.Apply{
+    display: flex;
+    align-items: center;
+}
+
+.hat-img{
+    width: 65px;
+    height: 65px;
+}
+
+.login{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.login-img{
+    width: 45px;
+    height: 45px;
+}
+.payment{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.payment-img{
+    width: 45px;
+    height: 45px;
+}
+
+.applicationStatus-img {
+    width: 45px;
+    height: 45px;
+}
+
+.profile-img{
+    width: 65px;
+    height: 65px;
+}
+
+

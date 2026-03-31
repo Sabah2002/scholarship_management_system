@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head><body>
+
+    <div class="loginwrapper">
+
+    <div class="login-image">
+    <img src="{{ url_for('static', filename='assets/staff.webp') }}" alt="staff Image">
+    </div>
+
+    <div class="loginform">
+
+        <h1>College Login!</h1>
+        <p class="subtitle">
+            Please login to your account
+        </p>
+
+
+<form action="/stafflogin" method="POST">
+
+    <label>Staff ID</label>
+<input type="text" name="staff_id" required>
+    <label>Password</label>
+    <input type="password" name="password" required>
+
+    <button type="submit">Login</button>
+</form>
+
+        <p class="signup">
+            Don’t have an account? <a href="{{url_for('staffRegister')}}">Register</a>
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Login</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+<body>
+
+<div class="loginwrapper">
+
+    <div class="login-image">
+<img src="{{ url_for('static', filename='assets/girl2.png') }}" alt="Student Image">
+    </div>
+
+    <div class="loginform">
+
+        <h1>Let the Scholarship Journey Begin!</h1>
+        <p class="subtitle">
+            Please login to your account
+        </p>
+
+
+<form action="/studentlogin" method="POST">
+
+    <label>Username</label>
+    <input type="text" name="username" required>
+
+    <label>Password</label>
+    <input type="password" name="password" required>
+
+    <button type="submit">Login</button>
+        <p class="signup">
+            Don’t have an account? <a href="{{url_for('register_student_page')}}">Register</a>
+        </p>
+    </div></form>
+</div>
+</body>
+</html>

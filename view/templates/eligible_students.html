@@ -1,0 +1,21 @@
+<h2>Eligible Students</h2>
+
+<table>
+<tr>
+    <th>Student ID</th>
+    <th>CGPA</th>
+    <th>Income</th>
+    <th>Department</th>
+    <th>Year</th>
+</tr>
+
+{% for s in students %}
+<tr>
+    <td>{{ s[1] }}</td>
+    <td>{{ s[2] }}</td>
+    <td>{{ s[3] }}</td>
+    <td>{{ s[4] }}</td>
+    <td>{{ s[5] }}</td>
+</tr>
+{% endfor %}
+</table>

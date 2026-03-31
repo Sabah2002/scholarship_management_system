@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Add Scholarship</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/addscholarship.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Add New Scholarship</h2>
+
+<form method="POST">
+
+<div class="form-group">
+<label>Scholarship Title</label>
+<input type="text" name="title" placeholder="Enter Scholarship Title" required>
+</div>
+
+<div class="form-group">
+<label>Description</label>
+<textarea name="description" placeholder="Enter scholarship description" required></textarea>
+</div>
+
+<div class="form-group">
+<label>Amount</label>
+<input type="number" name="amount" placeholder="Enter amount" required>
+</div>
+
+<div class="form-group">
+<label>Deadline</label>
+<input type="date" name="deadline" required>
+</div>
+
+<div class="form-group">
+<label>Maximum Applications</label>
+<input type="number" name="max_applications" placeholder="Enter maximum applications" >
+</div>
+
+<button type="submit" class="submit-btn">Create Scholarship</button>
+
+</form>
+
+<a href="/admin_page" class="back-btn">← Back to Dashboard</a>
+
+</div>
+
+</div>
+
+    <script>
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById("deadline").setAttribute("min", today);
+    </script>
+
+
+</body>
+</html>

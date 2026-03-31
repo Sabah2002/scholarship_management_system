@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select Scholarship</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/scholarship.css') }}">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <div class="sidebar">
+        <h2 class="sidebar-title">Select Scholarship</h2>
+
+        <a href="/student_page" class="back-btn">← Back</a>
+    </div>
+
+
+    <div class="content">
+
+        <div class="scholarship-container">
+
+            {% for s in scholarships %}
+            <div class="scholarship-card">
+
+                <h2>{{ s[1] }}</h2>
+
+                <p class="description">{{ s[2] }}</p>
+
+                <p class="amount">Amount: ₹{{ s[3] }}</p>
+
+                <p class="deadline">Deadline: {{ s[4] }}</p>
+
+
+
+                    <a href="{{ url_for('apply_Scholarship', id=s[0]) }}" class="apply-btn">
+                        Apply Now
+                    </a>
+
+            </div>
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+
+<head>
+
+    <title>Admin Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/student.css') }}">
+</head>
+        <body>
+            <header class="topheader">
+
+                <h1>Admin</h1>
+            </header>
+    <section class="dashboard">
+
+    <div class="card announcement">
+    <img src="{{ url_for('static', filename='assets/dashboard.svg') }}" class="announce Image">
+
+    <h3>Create New Announcements</h3>
+
+</div>
+
+
+    <div class="card highlight">
+        <img src="{{url_for('static',filename='assets/cap.svg')}}"class='hat-img'>
+        <h3><a href="{{ url_for('add_scholarship_page') }}">Add New Scholarship</a></h3>    </div>
+
+     <div  class="card highlight Registration">
+        <img src="{{url_for('static',filename='assets/cap.svg')}}"class='hat-img'>
+        <h3><a href="{{ url_for('admin_scholarships') }}">View all Scholarships</a></h3>    </div>
+
+    </div>
+
+
+     <div  class="card highlight Reports">
+        <img src="{{url_for('static',filename='assets/cap.svg')}}"class='hat-img'>
+        <h3><a href="{{ url_for('eligiblestudent') }}"> Eligible Scholarships</a></h3>    </div>
+
+    </div>
+
+    </section>
+    
+        
+    </body>
+</html>

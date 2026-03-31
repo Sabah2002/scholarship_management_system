@@ -1,0 +1,285 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-attachment: fixed;
+    background-color: white;
+    background: linear-gradient(to right, #c187f7, #94b8db);
+    overflow-y: auto;
+    padding-top: 60px;
+    overflow-y: auto;
+}
+
+.top-header {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    background: rgba(75, 0, 130, 0.9);
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+.top-header h1 {
+    margin: 0 auto;
+    font-size: 22px;
+}
+
+.back-btn {
+    font-size: 20px;
+    cursor: pointer;
+    padding: 8px 12px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h2, h3 {
+    color: indigo;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: indigo;
+    box-shadow: 0 0 5px rgba(75, 0, 130, 0.3);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(to right, indigo, violet);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(75, 0, 130, 0.3);
+}
+
+
+  /*Staff scholarship application*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f7f7f7;
+    overflow-y: auto;
+    display: flex;
+}
+
+.topheader {
+    background-color: #ffffff;
+    padding: 20px 40px;
+    border-bottom: 4px solid #2b0ae9;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.scholarship-cards, .container {
+    padding-top: 20px;
+}
+
+.topheader h1 {
+    margin: 0 auto;
+    font-size: 24px;
+}
+
+.back-btn {
+    position: absolute;
+    left: 20px;
+    font-size: 22px;
+    cursor: pointer;
+    color: #d8e216;
+}
+
+.container {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.scholarship-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #ddd;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.scholarship-card:hover {
+    transform: translateY(-5px);
+    border-color: #2b0ae9;
+}
+
+.scholarship-card h2 {
+    color: #2b0ae9;
+    margin-bottom: 15px;
+}
+
+.scholarship-card p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.apply-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 18px;
+    background-color: #2b0ae9;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.apply-btn:hover {
+    background-color: #000;
+}
+
+/* ADMIN SCHOLARSHIP AADDING */
+
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.page-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.form-card {
+    width: 420px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.form-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #555;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group textarea {
+    resize: none;
+    height: 80px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #6a11cb;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #6a11cb;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #4e0ea3;
+}
+
+.back-link {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.back-link a {
+    text-decoration: none;
+    color: #6a11cb;
+    font-size: 14px;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}

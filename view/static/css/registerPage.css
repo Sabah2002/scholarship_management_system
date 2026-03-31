@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f3e8ff, #e9d5ff);
+    justify-content: center;
+    min-height: 100vh;
+}
+
+form {
+    background: #ffffff;
+    padding: 30px 35px;
+    width: 380px;
+    border-radius: 12px;
+    margin: auto;
+    box-shadow: 0 10px 25px rgba(150, 100, 200, 0.2);
+}
+
+form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #7c3aed;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #6b21a8;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    border-color: #a855f7;
+    outline: none;
+    box-shadow: 0 0 6px rgba(168, 85, 247, 0.4);
+}
+
+.form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: 0.3s ease;
+    box-sizing: border-box;
+    background: white;
+}
+
+.form-group select:focus {
+    border-color: #a855f7;
+    outline: none;
+    box-shadow: 0 0 6px rgba(168, 85, 247, 0.4);
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #c084fc, #a855f7);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #a855f7, #9333ea);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 450px) {
+    form {
+        width: 90%;
+    }
+}

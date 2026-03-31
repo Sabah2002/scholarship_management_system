@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<head>
+
+    <title>Student Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/student.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+        <body>
+            
+            <header class="topheader">
+                <div class="back-btn" onclick="history.back()">
+                            <i class="fas fa-arrow-left"></i>
+
+                </div>
+                <h1>Student</h1>
+            </header>
+    <section class="dashboard">
+
+    <div class="card highlight announcement">
+<img src="{{ url_for('static', filename='assets/announce.svg') }}" class="announce-img">
+<h3> <a href="{{url_for('announcement')}}">Announcements</a> </h3>
+</div>
+
+
+    <div class="card highlight Apply">
+<img src="{{ url_for('static', filename='assets/cap_pink.png') }}"class="hat-img">
+
+<h3> <a href="{{url_for('selectScholarshipPage')}}">Apply For Scholarships</a></h3>
+
+    </div>
+    <div  class="card highlight payment">
+<img src="{{ url_for('static', filename='assets/payment.svg') }}"class="payment-img">
+<h3><a href="{{url_for('checkPaymentStatus')}}">Payment Status</a></h3>
+    </div>
+
+
+    <div  class="card highlight">
+<img src="{{ url_for('static', filename='assets/apply.svg') }}"class="applicationStatus-img">
+
+            <h3><a href="{{url_for('studApplicationStatus')}}">Application Status</a></h3>
+
+    </div>
+    <div  class="card highlight">
+<img src="{{ url_for('static', filename='assets/profile_pink.png') }}"class="profile-img">
+
+            <h3><a href="{{url_for('studProfile')}}">My Profile</a></h3>
+    </div>
+        <div  class="card login">
+<img src="{{ url_for('static', filename='assets/login.svg') }}"class="login-img">
+
+            <h3><a href="{{url_for('homepage')}}">Logout</a></h3>
+
+    </div>
+
+    </section>
+    
+        
+    </body>
+</html>

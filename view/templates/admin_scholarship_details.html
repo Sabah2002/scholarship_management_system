@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Applications</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/adminScholar.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h2>Scholarship Applications</h2>
+
+<!-- APPROVED -->
+<h3 class="approved">Approved Students</h3>
+<table>
+<tr>
+<th>Student ID</th>
+<th>Name</th>
+<th>CGPA</th>
+<th>Income</th>
+<th>Dept</th>
+<th>Year</th>
+</tr>
+
+{% for a in approved %}
+<tr>
+<td>{{ a[0] }}</td>
+<td>{{ a[1] }}</td>
+<td>{{ a[2] }}</td>
+<td>{{ a[3] }}</td>
+<td>{{ a[4] }}</td>
+<td>{{ a[5] }}</td>
+</tr>
+{% endfor %}
+</table>
+
+<!-- REJECTED -->
+<h3 class="rejected">Rejected Students</h3>
+<table>
+<tr>
+<th>Student ID</th>
+<th>Name</th>
+<th>CGPA</th>
+<th>Income</th>
+<th>Dept</th>
+<th>Year</th>
+</tr>
+
+{% for r in rejected %}
+<tr>
+<td>{{ r[0] }}</td>
+<td>{{ r[1] }}</td>
+<td>{{ r[2] }}</td>
+<td>{{ r[3] }}</td>
+<td>{{ r[4] }}</td>
+<td>{{ r[5] }}</td>
+
+</tr>
+{% endfor %}
+</table>
+
+</div>
+
+</body>
+</html>

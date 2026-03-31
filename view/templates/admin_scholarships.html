@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scholarships</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/adminScholar.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>All Scholarships</h2>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Amount</th>
+            <th>Action</th>
+        </tr>
+
+        {% for s in scholarships %}
+        <tr>
+            <td>{{ s[0] }}</td>
+            <td>{{ s[1] }}</td>
+            <td>₹{{ s[2] }}</td>
+            <td>
+                <a href="{{ url_for('view_all_applications', id=s[0]) }}">
+                    View Applications
+                </a>
+            </td>
+        </tr>
+        {% endfor %}
+
+    </table>
+</div>
+
+</body>
+</html>

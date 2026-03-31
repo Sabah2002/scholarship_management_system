@@ -1,0 +1,97 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+}
+
+/* Glass container */
+.container {
+    width: 85%;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    color: white;
+}
+
+/* Titles */
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #e0e0e0;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* Header */
+th {
+    background: rgba(80, 28, 201, 0.548);
+    padding: 14px;
+    font-weight: 600;
+}
+
+/* Rows */
+td {
+    padding: 12px;
+    text-align: center;
+    font-weight: 400;
+    background: rgba(255,255,255,0.1);
+}
+
+/* Hover effect */
+tr:hover td {
+    background: rgba(133, 60, 60, 0.2);
+    transition: 0.3s;
+}
+
+/* Status colors */
+.approved {
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+.rejected {
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+.pending {
+    color: #f1c40f;
+    font-weight: bold;
+}
+
+/* CENTER BUTTON */
+.select-btn {
+    display: block;
+    margin: 40px auto 0 auto;
+    padding: 14px 28px;
+    background: linear-gradient(45deg, #4e61a6, #1b1dc4d1);
+    border: none;
+    border-radius: 30px;
+    color: whitesmoke;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+
+}
+
+/* Hover button */
+.select-btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(45deg, #2d87b4, #5d2688);
+}

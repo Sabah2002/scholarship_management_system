@@ -1,0 +1,85 @@
+<head>
+    <link rel="stylesheet" href="{{url_for('static',filename='css/profilepage.css')}}">
+</head>
+<body>
+
+<header class="profile-header">
+<div class="back-btn" onclick="history.back()">←</div>
+        <h1>My Profile</h1>
+</header>
+
+<div class="profile-container">
+
+    <div class="profile-pic-section">
+        <img src="{{url_for('static',filename='assets/girl2.png')}}" 
+             alt="Profile Picture" class="profile-pic" id="preview">
+        
+        <label for="upload-photo" class="upload-btn">
+            <i class="fas fa-camera"></i> Change Photo
+        </label>
+        <input type="file" id="upload-photo" accept="image/*" hidden>
+    </div>
+
+    <div class="profile-details">
+
+        <div class="detail-row">
+            <span>Full Name</span>
+            <p>Sabah Km</p>
+        </div>
+
+        <div class="detail-row">
+            <span>Register Number</span>
+            <p>LTKR23CS145</p>
+        </div>
+
+        <div class="detail-row">
+            <span>Email</span>
+            <p>sabahkm123@gmail.com</p>
+        </div>
+
+        <div class="detail-row">
+            <span>Mobile</span>
+            <p>+91 9876543210</p>
+        </div>
+
+        <div class="detail-row">
+            <span>College</span>
+            <p>College of Engineering,Trikaripur,Cheemeni</p>
+        </div>
+
+        <div class="detail-row">
+            <span>Course</span>
+            <p>B-Tech Computer Science</p>
+        </div>
+
+        <div class="detail-row">
+            <span>Department</span>
+            <p>Computer Science</p>
+        </div>
+
+        <div class="detail-row">
+            <span>Year</span>
+            <p>3rd Year</p>
+        </div>
+
+        <div class="detail-row">
+            <span>CGPA</span>
+            <p>9.99</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+document.getElementById("upload-photo").addEventListener("change", function(event){
+    const reader = new FileReader();
+    reader.onload = function(){
+        document.getElementById("preview").src = reader.result;
+    }
+    reader.readAsDataURL(event.target.files[0]);
+});
+</script>
+
+</body>
+</html>

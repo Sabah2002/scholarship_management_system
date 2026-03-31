@@ -1,0 +1,84 @@
+     * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    background: #f2f7f4;
+}
+
+.header {
+    text-align: center;
+    height: 210px;
+    width: initial;
+    padding: 40px;
+    background-image: url("../assets/banner2.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.header h1 {
+    margin-bottom: 10px;
+}
+
+.role-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 60px;
+}
+
+.role-card {
+    width: 300px;
+    height: 183px;
+    padding: 30px;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.role-card h2 {
+    margin-bottom: 10px;
+}
+
+.role-card p {
+    margin-bottom: 20px;
+}
+
+.role-card a {
+    text-decoration: none;
+    background: white;
+    color: black;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.student {
+    background: #ff7a8a;
+}
+
+.staff {
+    background: #b76fd8;
+}
+
+.admin {
+    background: #6c7ae0;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+
+    background-color:  rgb(238, 239, 241);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}

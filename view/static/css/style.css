@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fdfafa;
+}
+
+.loginwrapper {
+    display: flex;
+    align-items: flex-start;
+    justify-content:flex-start ;
+    height: 100vh;
+    padding: 40px;
+    gap: 30px;
+    background: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+.login-image {
+    display: flex;
+    align-items: center;
+}
+
+.login-image img {
+    width: 550px;
+    height: 100;
+    align-items: start;
+    max-height: 150vh;
+    object-fit: cover;
+
+}
+
+.login-image2 {
+    display: flex;
+    align-items: center;
+}
+
+.login-image2 {
+    width: 550px;
+    height: 100;
+    align-items: start;
+    max-height: 150vh;
+    object-fit: cover;
+
+}
+.loginform {
+    width: 400px;
+}
+
+.logo {
+    margin-bottom: 20px;
+}
+
+.loginform h1 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+.forgot {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.forgot a {
+    text-decoration: none;
+    color: #1a73e8;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #f4d03f;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f1c40f;
+}
+
+.signup {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.signup a {
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+     }
+
+

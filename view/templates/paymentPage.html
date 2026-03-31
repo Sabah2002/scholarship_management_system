@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href=" {{url_for('static',filename='css/payment.css')}}">
+</head>
+<body> 
+
+    <div class="page-header">
+        <h1>Payment by Account Number</h1>
+        <p class="breadcrumb">Home / Payment Status / Payment by Account Number</p>
+    </div>
+
+    <div class="card">
+
+        <div class="form-group">
+            <label>Bank:</label>
+            <input type="text" placeholder="Enter First Few Characters Of Bank Name">
+        </div>
+
+        <div class="form-group">
+            <label>Enter Account Number:</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label>Confirm Account Number:</label>
+            <input type="text">
+        </div>
+
+        <div class="captcha-section">
+            <div class="captcha-box">6XH9T</div>
+            <button class="refresh-btn">↻</button>
+        </div>
+
+        <div class="form-group">
+            <label>Word Verification:</label>
+            <input type="text">
+        </div>
+
+        <div class="btn-group">
+            <button class="primary-btn">Send OTP on SMS / Sandes App</button>
+            <button class="reset-btn">Reset</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

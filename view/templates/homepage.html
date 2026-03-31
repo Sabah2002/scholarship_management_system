@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Scholarship Management System</title>
+</head>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/homepage.css') }}">
+
+<body>
+
+    <header class="header">
+        <h1>Scholarship Management System</h1>
+        <p>Empowering Students Through Education</p>
+    </header>
+
+    <section class="role-section">
+
+        <div class="role-card student">
+            <h2>Student</h2>
+            <p>Apply and track scholarships</p>
+
+        <a href="{{ url_for('student_login') }}">Login</a>
+          </div>
+        <div class="role-card admin">
+            <h2>Admin</h2>
+            <p>Manage scholarships & users</p>
+            
+<a href="{{ url_for('admin') }}">Login</a>
+        </div>
+    </section>
+
+</body>
+</html>

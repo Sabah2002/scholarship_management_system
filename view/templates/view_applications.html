@@ -1,0 +1,36 @@
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/view_applictns.css') }}">
+<h2>Applications</h2>
+<div class="container">
+
+    <h1>{{ title }}</h1>
+
+<table>
+<tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>CGPA</th>
+    <th>Income</th>
+    <th>Department</th>
+    <th>Year</th>
+    <th>Status</th>
+</tr>
+
+{% for a in applications %}
+<tr>
+    <td>{{ a[0] }}</td>
+    <td>{{ a[1] }}</td>
+    <td>{{ a[2] }}</td>
+    <td>{{ a[3] }}</td>
+    <td>{{ a[4] }}</td>
+    <td>{{ a[5] }}</td>
+    <td>{{ a[6] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<br>
+<a href="{{ url_for('select_eligible_students',id=scholarship_id)}}">
+    <button class="select-btn">Select Eligible Students</button>
+</a>
